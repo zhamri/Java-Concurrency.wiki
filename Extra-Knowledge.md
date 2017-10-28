@@ -1,0 +1,1 @@
+* [What is Streaming Data?](https://aws.amazon.com/streaming-data/)
