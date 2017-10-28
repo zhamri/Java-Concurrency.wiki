@@ -1,1 +1,2 @@
 * [What is Streaming Data?](https://aws.amazon.com/streaming-data/)
+* [Real-Time Data From The Internet Of Things (IOT)](https://hortonworks.com/blog/real-world-examples-real-time-data-internet-things/)
